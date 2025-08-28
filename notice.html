@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>notice | imaginary</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/sub.css" />
+    <script src="js/common.js"></script>
+  </head>
+  <body>
+    <!-- a.hidden{본문 바로가기} -->
+    <a href="#main" class="hidden">본문 바로가기</a>
+    <hr />
+
+    <!-- s: header -->
+    <!-- header#header.header+main#main.main+footer#footer.footer -->
+    <header id="header" class="header">
+      <div class="inner">
+        <nav>
+          <!-- h1.logo>a{imaginary} -->
+          <h1 class="logo">
+            <a href="./index.html"><i class="hidden">imaginary</i></a>
+          </h1>
+          <!-- ul.gnb>li*4>a -->
+          <ul class="gnb">
+            <li><a href="company.html">company</a></li>
+            <li><a href="franchise.html">franchise</a></li>
+            <li><a href="notice.html">notice</a></li>
+            <li><a href="financial.html">financial</a></li>
+          </ul>
+          <!-- .util-menu>a.login -->
+          <div class="util-menu">
+            <a href="login.html" class="login"><i class="hidden">로그인</i></a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- // e: header -->
+    <hr />
+
+    <!-- s: main -->
+    <main id="main" class="sub-main notice">
+      <section class="sub-visual">
+        <h2>notice</h2>
+      </section>
+
+      <!-- section.board>.inner>h3.sec-title -->
+      <section class="board">
+        <div class="inner">
+          <h3 class="sec-title">공지 & 언론보도</h3>
+
+          <!-- .tab>.tab-menu+.tab-con -->
+          <div class="tab">
+            <div class="tab-menu">
+              <a href="#" class="active">전체</a>
+              <a href="#">공지</a>
+              <a href="#">언론보도</a>
+            </div>
+
+            <div class="tab-con">
+              <!-- .search+ul.news-list -->
+              <div class="search">
+                <form action="#">
+                  <div class="input-wrap">
+                    <input type="text" placeholder="검색어를 입력하세요" />
+                    <button type="submit"><i class="hidden">검색</i></button>
+                  </div>
+                </form>
+              </div>
+
+              <ul class="news-list">
+                <!-- li*6>a>strong.badge{new}+em{언론보도}+(fig>img)+div.news-con>h4+p+time -->
+                <li>
+                  <a href="">
+                    <strong class="badge"><i class="hidden">new</i></strong
+                    ><em>언론보도</em>
+                    <figure>
+                      <img src="./img/news-pic1.png" alt="imaginary, "2050
+                      넷제로" 로드맵 처음 구체화" />
+                    </figure>
+                    <div class="news-con">
+                      <h4>imaginary, "2050 넷제로" 로드맵 처음 구체화</h4>
+                      <p>
+                        이를 위해 사외 전문위원이 포함된 ‘안전보건경영위원회’를
+                        신설하고, 준법 가이드라인 배포 및 체크리스트를
+                        점검했다고 보고서를 통해 강조했다.
+                      </p>
+                      <time datetime="2025-08-27">2025.08.27</time>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <strong class="badge"><i class="hidden">new</i></strong
+                    ><em>언론보도</em>
+                    <figure><img src="./img/news-pic2.png" alt="" /></figure>
+                    <div class="news-con">
+                      <h4>
+                        10억위안 그린본드 발행…“친환경 에너지 투자 확대할 것”
+                      </h4>
+                      <p>
+                        첫 번째 글로벌 공모 채권이기도 한 이번 그린본드는 유럽,
+                        아시아 등의 기관 투자자들에게 전량 배정됐다.
+                      </p>
+                      <time datetime="2025-08-27">2025.08.27</time>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <strong class="badge"><i class="hidden">new</i></strong
+                    ><em>언론보도</em>
+                    <figure>
+                      <img
+                        src="https://imgnews.pstatic.net/image/437/2025/06/19/0000445224_001_20250619103418843.jpg?type=w647"
+                        alt=""
+                      />
+                    </figure>
+                    <div class="news-con">
+                      <h4>지난해 매출 10조7252억원, 영업익 7383억원 달성</h4>
+                      <p>
+                        사업별로 보면, 케미칼 부문은 매출이 전년 대비 61.3%
+                        증가한 5조3640억원, 영업이익이 174.6% 증가한
+                        1조468억원을 기록했다.
+                      </p>
+                      <time datetime="2025-08-27">2025.08.27</time>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <em>공지</em>
+                    <figure><img src="./img/news-pic4.png" alt="" /></figure>
+                    <div class="news-con">
+                      <h4>신재생·수소 기술로 "2050 탄소 중립" 나선다</h4>
+                      <p>
+                        신재생 에너지 사업에서 확보한 ‘기후변화 대응
+                        기술(Climate Tech)’를 활용해 2050년까지 온실가스 배출량
+                        ‘제로(0)’ 달성에 나선다.
+                      </p>
+                      <time datetime="2025-08-27">2025.08.27</time>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <em>공지</em>
+                    <figure><img src="./img/news-pic5.png" alt="" /></figure>
+                    <div class="news-con">
+                      <h4>선제 투자 위해 조직 개편…핵심 인재도 적극 영입</h4>
+                      <p>
+                        태양광과 수소 사업에 대한 대규모 투자 계획을 실행할 수
+                        있는 조직을 구축해 글로벌 친환경 에너지기업 도약을 위한
+                        중장기 전략을 차질없이 실행하겠다는 것이다.
+                      </p>
+                      <time datetime="2025-08-27">2025.08.27</time>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <em>언론보도</em>
+                    <figure><img src="./img/news-pic6.png" alt="" /></figure>
+                    <div class="news-con">
+                      <h4>imaginary, 신성장 동력 확보 위해 유상증자 나서</h4>
+                      <p>
+                        태양광과 그린 수소 사업에 대한 선제적 투자로 친환경
+                        에너지 분야의 글로벌 선도 기업으로 도약하기 위한 재원
+                        마련 차원이다.
+                      </p>
+                      <time datetime="2025-08-27">2025.08.27</time>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+
+              <!-- a.btn{더보기} -->
+              <a href="#" class="btn">더보기</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- // e: main -->
+    <hr />
+
+    <!-- s: footer -->
+    <footer id="footer" class="footer">
+      <!-- .inner>.foot-logo+address+p.copyright -->
+      <div class="inner">
+        <div class="foot-logo"><i class="hidden">imaginary</i></div>
+
+        <address>
+          <!-- dl>(dt+dd)*4 -->
+          <dl>
+            <dt>address</dt>
+            <dd>경기도 고양시 일산동구 탄중로 416</dd>
+
+            <dt>tel</dt>
+            <dd>031.866.1234</dd>
+
+            <dt>fax</dt>
+            <dd>02.6008.1234</dd>
+
+            <dt>e-mail</dt>
+            <dd>imaginary@gmail.com</dd>
+          </dl>
+        </address>
+
+        <p class="copyright">
+          Copyright &copy; 2022 &amp; min &middot; max imaginary. All Right
+          Reserved
+        </p>
+      </div>
+    </footer>
+    <!-- // e: footer -->
+
+    <!-- button:button.btn-top{TOP} -->
+    <button type="button" class="btn-top">
+      <i class="hidden">TOP</i>
+    </button>
+  </body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>imaginary</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <script src="js/common.js"></script>
+  </head>
+  <body>
+    <!-- a.hidden{본문 바로가기} -->
+    <a href="#main" class="hidden">본문 바로가기</a>
+    <hr />
+
+    <!-- s: header -->
+    <!-- header#header.header+main#main.main+footer#footer.footer -->
+    <header id="header" class="header">
+      <div class="inner">
+        <nav>
+          <!-- h1.logo>a{imaginary} -->
+          <h1 class="logo">
+            <a href="./index.html"><i class="hidden">imaginary</i></a>
+          </h1>
+          <!-- ul.gnb>li*4>a -->
+          <ul class="gnb">
+            <li><a href="company.html">company</a></li>
+            <li><a href="franchise.html">franchise</a></li>
+            <li><a href="notice.html">notice</a></li>
+            <li><a href="financial.html">financial</a></li>
+          </ul>
+          <!-- .util-menu>a.login -->
+          <div class="util-menu">
+            <a href="login.html" class="login"><i class="hidden">로그인</i></a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- // e: header -->
+    <hr />
+
+    <!-- s: main -->
+    <main id="main" class="main">
+      <!-- s: hero -->
+      <section class="hero">
+        <div class="video">
+          <iframe
+            src="https://www.youtube.com/embed/eny0BqmSwmM?si=ZlF39HLa6rnnj6bu&controls=0&autoplay=1&mute=1&loop=1&playlist=eny0BqmSwmM"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+          <!-- <video src="./video/video.mp4" autoplay muted loop></video> -->
+        </div>
+        <!-- .hero-title>h2+p -->
+        <div class="hero-title">
+          <h2><b>Merging</b> creativity & technology.</h2>
+          <p>welcome to <strong>imaginary</strong></p>
+        </div>
+      </section>
+      <!-- // e: hero -->
+
+      <!-- s: intro -->
+      <section class="intro">
+        <div class="inner">
+          <!-- .intro-con>h3+p -->
+          <div class="intro-con">
+            <h3>We specialize in creative operations.</h3>
+            <p>
+              We act as an extended member of your creative, marketing and
+              production teams. This allows you to scale, expand, improve and
+              enhance your content.
+            </p>
+          </div>
+
+          <!-- ul.intro-list>li*3>dl>dt+dd -->
+          <ul class="intro-list">
+            <li>
+              <dl>
+                <dt>줄이고</dt>
+                <dd>
+                  자원의 효율적 사용으로<br />
+                  탄소 배출을 줄입니다.
+                </dd>
+              </dl>
+            </li>
+            <li>
+              <dl>
+                <dt>개선하여</dt>
+                <dd>
+                  지속 가능한 방식을 제시하고<br />
+                  소비자 경험을 개선합니다.
+                </dd>
+              </dl>
+            </li>
+            <li>
+              <dl>
+                <dt>혁신합니다</dt>
+                <dd>
+                  AI, 디지털 및 바이오 기술로<br />
+                  사업 모델을 혁신합니다.
+                </dd>
+              </dl>
+            </li>
+          </ul>
+
+          <!-- a.more{더보기} -->
+          <a href="./company.html" class="btn">더보기</a>
+        </div>
+      </section>
+      <!-- // e: intro -->
+
+      <!-- s: links -->
+      <section class="links">
+        <!-- ul.link-list>li*2>a>div.link-title>h4+p -->
+        <ul class="link-list">
+          <li>
+            <a href="#">
+              <div class="link-title">
+                <h4>web <b>online</b> events</h4>
+                <p>웹 버전의 온라인 행사부터.</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <div class="link-title">
+                <h4>metaverse <b>online</b> events</h4>
+                <p>최신 트렌드의 메타버스 온라인 행사까지.</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <!-- // e: links -->
+    </main>
+    <!-- // e: main -->
+    <hr />
+
+    <!-- s: footer -->
+    <footer id="footer" class="footer">
+      <!-- .inner>.foot-logo+address+p.copyright -->
+      <div class="inner">
+        <div class="foot-logo"><i class="hidden">imaginary</i></div>
+
+        <address>
+          <!-- dl>(dt+dd)*4 -->
+          <dl>
+            <dt>address</dt>
+            <dd>경기도 고양시 일산동구 탄중로 416</dd>
+
+            <dt>tel</dt>
+            <dd>031.866.1234</dd>
+
+            <dt>fax</dt>
+            <dd>02.6008.1234</dd>
+
+            <dt>e-mail</dt>
+            <dd>imaginary@gmail.com</dd>
+          </dl>
+        </address>
+
+        <p class="copyright">
+          Copyright &copy; 2022 &amp; min &middot; max imaginary. All Right
+          Reserved
+        </p>
+      </div>
+    </footer>
+    <!-- // e: footer -->
+
+    <!-- button:button.btn-top{TOP} -->
+    <button type="button" class="btn-top">
+      <i class="hidden">TOP</i>
+    </button>
+  </body>
+</html>
