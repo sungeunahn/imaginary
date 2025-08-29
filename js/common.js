@@ -1,6 +1,8 @@
 // common.js: 공통 스크립트
 
 document.addEventListener("DOMContentLoaded", function () {
+  AOS.init();
+
   const btnTop = document.querySelector(".btn-top");
   if (!btnTop) return;
 
